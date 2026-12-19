@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GramHealth AI - multilingual rural healthcare awareness and assistance." />
+  <title>GramHealth AI | Rural Healthcare Awareness</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="GramHealth AI home">
+      <span class="brand-mark">✚</span>
+      <span>GramHealth <b>AI</b></span>
+    </a>
+    <nav>
+      <a href="#services" data-en="Health topics" data-hi="स्वास्थ्य विषय">Health topics</a>
+      <a href="#assistant" data-en="AI assistant" data-hi="AI सहायक">AI assistant</a>
+      <a href="#about" data-en="About" data-hi="हमारे बारे में">About</a>
+    </nav>
+    <div class="header-actions">
+      <select id="language" aria-label="Choose language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+      </select>
+      <a class="small-cta" href="#assistant" data-en="Ask GramHealth" data-hi="सवाल पूछें">Ask GramHealth</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow" data-en="HEALTH INFORMATION FOR EVERY COMMUNITY" data-hi="हर समुदाय के लिए स्वास्थ्य जानकारी">HEALTH INFORMATION FOR EVERY COMMUNITY</span>
+        <h1 data-en="Better health begins with the right information." data-hi="बेहतर स्वास्थ्य की शुरुआत सही जानकारी से होती है।">Better health begins with the right information.</h1>
+        <p data-en="Simple, accessible healthcare awareness in English and Hindi—created with rural communities in mind." data-hi="ग्रामीण समुदायों के लिए अंग्रेज़ी और हिंदी में सरल और सुलभ स्वास्थ्य जागरूकता।">Simple, accessible healthcare awareness in English and Hindi—created with rural communities in mind.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#assistant" data-en="Talk to GramHealth AI →" data-hi="GramHealth AI से बात करें →">Talk to GramHealth AI →</a>
+          <a class="text-btn" href="#services" data-en="Explore health topics" data-hi="स्वास्थ्य विषय देखें">Explore health topics</a>
+        </div>
+        <div class="trust-note"><span class="pulse"></span><span data-en="Health education • English & Hindi • Safety-first" data-hi="स्वास्थ्य शिक्षा • अंग्रेज़ी और हिंदी • सुरक्षा प्राथमिकता">Health education • English & Hindi • Safety-first</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-placeholder">
+          <div class="photo-icon">✚</div>
+          <strong data-en="Healthcare awareness for rural India" data-hi="ग्रामीण भारत के लिए स्वास्थ्य जागरूकता">Healthcare awareness for rural India</strong>
+          <span data-en="Replace this panel with your verified project photograph." data-hi="इस स्थान पर अपनी सत्यापित परियोजना की तस्वीर लगाएं।">Replace this panel with your verified project photograph.</span>
+        </div>
+        <div class="floating-card"><span class="float-icon">♥</span><div><b data-en="Care & awareness" data-hi="देखभाल और जागरूकता">Care & awareness</b><small data-en="Information made simpler" data-hi="आसान भाषा में जानकारी">Information made simpler</small></div></div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Project highlights">
+      <div><b>2</b><span data-en="Languages" data-hi="भाषाएँ">Languages</span></div>
+      <div><b>8+</b><span data-en="Health awareness topics" data-hi="स्वास्थ्य जागरूकता विषय">Health awareness topics</span></div>
+      <div><b>24/7</b><span data-en="Self-service access" data-hi="स्वयं जानकारी प्राप्त करें">Self-service access</span></div>
+      <div><b>AI</b><span data-en="Assisted learning" data-hi="AI आधारित सहायता">Assisted learning</span></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <span class="eyebrow" data-en="LEARN & STAY INFORMED" data-hi="सीखें और जागरूक रहें">LEARN & STAY INFORMED</span>
+        <h2 data-en="Explore health topics" data-hi="स्वास्थ्य विषय जानें">Explore health topics</h2>
+        <p data-en="Start with a topic. Ask the assistant for simple, general health information." data-hi="किसी विषय से शुरुआत करें और सहायक से सामान्य स्वास्थ्य जानकारी पूछें।">Start with a topic. Ask the assistant for simple, general health information.</p>
+      </div>
+      <div class="topic-grid">
+        <button class="topic-card" data-topic="Preventive healthcare"><span class="topic-icon mint">✚</span><b data-en="Preventive care" data-hi="निवारक देखभाल">Preventive care</b><small data-en="Healthy habits and check-ups" data-hi="स्वस्थ आदतें और जाँच">Healthy habits and check-ups</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-topic="Maternal and child health"><span class="topic-icon peach">♡</span><b data-en="Mother & child" data-hi="माँ और बच्चा">Mother & child</b><small data-en="Care during pregnancy and childhood" data-hi="गर्भावस्था और बचपन की देखभाल">Care during pregnancy and childhood</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-topic="Nutrition and hygiene"><span class="topic-icon yellow">❋</span><b data-en="Nutrition & hygiene" data-hi="पोषण और स्वच्छता">Nutrition & hygiene</b><small data-en="Food, clean water and hygiene" data-hi="भोजन, स्वच्छ पानी और स्वच्छता">Food, clean water and hygiene</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-topic="Diabetes and blood pressure awareness"><span class="topic-icon lavender">⌁</span><b data-en="Diabetes & BP" data-hi="मधुमेह और BP">Diabetes & BP</b><small data-en="Awareness and routine monitoring" data-hi="जागरूकता और नियमित जाँच">Awareness and routine monitoring</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-topic="Vaccination awareness"><span class="topic-icon blue">✧</span><b data-en="Vaccination" data-hi="टीकाकरण">Vaccination</b><small data-en="Why vaccines matter" data-hi="टीके क्यों ज़रूरी हैं">Why vaccines matter</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-topic="First aid awareness"><span class="topic-icon rose">＋</span><b data-en="First aid" data-hi="प्राथमिक उपचार">First aid</b><small data-en="Basic first-aid awareness" data-hi="प्राथमिक उपचार की सामान्य जानकारी">Basic first-aid awareness</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-topic="Emergency awareness"><span class="topic-icon red">!</span><b data-en="Emergency awareness" data-hi="आपातकालीन जानकारी">Emergency awareness</b><small data-en="Recognise when urgent help is needed" data-hi="तुरंत सहायता कब ज़रूरी है">Recognise when urgent help is needed</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-topic="Rural healthcare services"><span class="topic-icon green">⌂</span><b data-en="Local health services" data-hi="स्थानीय स्वास्थ्य सेवाएँ">Local health services</b><small data-en="PHCs and community health support" data-hi="PHC और सामुदायिक स्वास्थ्य सहायता">PHCs and community health support</small><span class="card-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="assistant-section" id="assistant">
+      <div class="assistant-intro">
+        <span class="eyebrow" data-en="YOUR HEALTH AWARENESS COMPANION" data-hi="आपका स्वास्थ्य जागरूकता साथी">YOUR HEALTH AWARENESS COMPANION</span>
+        <h2 data-en="Ask GramHealth AI" data-hi="GramHealth AI से पूछें">Ask GramHealth AI</h2>
+        <p data-en="Ask a general health-awareness question in English or Hindi. This starter interface uses sample responses; connect your trained model endpoint to enable live AI answers." data-hi="अंग्रेज़ी या हिंदी में सामान्य स्वास्थ्य जागरूकता का सवाल पूछें। यह शुरुआती इंटरफ़ेस उदाहरण उत्तर देता है; लाइव AI के लिए अपने प्रशिक्षित मॉडल का endpoint जोड़ें।">Ask a general health-awareness question in English or Hindi. This starter interface uses sample responses; connect your trained model endpoint to enable live AI answers.</p>
+        <div class="safety-mini"><span>✓</span><span data-en="Designed for education, not diagnosis or prescriptions." data-hi="शिक्षा के लिए, निदान या दवा लिखने के लिए नहीं।">Designed for education, not diagnosis or prescriptions.</span></div>
+      </div>
+      <div class="chat-panel">
+        <div class="chat-top"><div class="bot-avatar">✚</div><div><b>GramHealth AI</b><small><span class="online-dot"></span><span data-en="Awareness assistant" data-hi="जागरूकता सहायक">Awareness assistant</span></small></div><span class="demo-tag">DEMO</span></div>
+        <div class="chat-messages" id="messages" aria-live="polite">
+          <div class="message bot-message" data-en="Namaste! I can share general health-awareness information. What would you like to learn about today?" data-hi="नमस्ते! मैं सामान्य स्वास्थ्य जागरूकता की जानकारी दे सकता हूँ। आज आप किस बारे में जानना चाहेंगे?">Namaste! I can share general health-awareness information. What would you like to learn about today?</div>
+        </div>
+        <div class="suggestions">
+          <button data-question="How can I maintain good hygiene?">Hygiene tips</button>
+          <button data-question="Why is vaccination important?">Vaccination</button>
+          <button data-question="What is blood pressure awareness?">Blood pressure</button>
+        </div>
+        <form id="chat-form" class="chat-form">
+          <input id="question" type="text" placeholder="Type your health-awareness question..." autocomplete="off" required />
+          <button type="submit" aria-label="Send message">➤</button>
+        </form>
+        <p class="chat-disclaimer" data-en="Demo responses only. For medical concerns, contact a qualified healthcare professional." data-hi="यह केवल डेमो उत्तर हैं। स्वास्थ्य समस्या के लिए योग्य स्वास्थ्य पेशेवर से संपर्क करें।">Demo responses only. For medical concerns, contact a qualified healthcare professional.</p>
+      </div>
+    </section>
+
+    <section class="emergency" id="about">
+      <div class="emergency-symbol">!</div>
+      <div><span class="eyebrow" data-en="PLEASE READ" data-hi="कृपया पढ़ें">PLEASE READ</span><h2 data-en="Your safety comes first." data-hi="आपकी सुरक्षा सबसे पहले।">Your safety comes first.</h2><p data-en="GramHealth AI is an educational awareness tool. It cannot diagnose conditions, prescribe medicines, or replace a doctor. If someone may be experiencing a medical emergency, seek urgent local medical help immediately." data-hi="GramHealth AI एक शैक्षिक जागरूकता उपकरण है। यह बीमारी का निदान या दवा नहीं बता सकता और डॉक्टर का विकल्प नहीं है। आपातकालीन स्थिति में तुरंत स्थानीय चिकित्सा सहायता लें।">GramHealth AI is an educational awareness tool. It cannot diagnose conditions, prescribe medicines, or replace a doctor. If someone may be experiencing a medical emergency, seek urgent local medical help immediately.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">✚</span><span>GramHealth <b>AI</b></span></a><span>© 2026 GramHealth AI · Healthcare awareness for all</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
